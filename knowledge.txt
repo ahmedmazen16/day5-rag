@@ -1,0 +1,22 @@
+Nile Beans Coffee Co. Operations Handbook
+
+1. Company Overview
+Nile Beans Coffee Co. is a coffee chain founded in Cairo in 2019. We operate 4 branches: Zamalek, Maadi, Heliopolis, and New Cairo. Our central warehouse is in Nasr City and supplies all branches twice a week, on Sundays and Wednesdays. Each branch serves about 450 customers per day.
+
+2. Suppliers
+Our coffee beans come from Sidamo Highlands Cooperative in Ethiopia and arrive green, then are roasted at our Nasr City roastery. Fresh milk is delivered daily at 6:00 AM by Delta Dairy Farms. Paper cups and lids come from a local supplier in 6th of October City.
+
+3. Ordering and Lead Times
+Coffee beans have a lead time of 21 days from order to arrival at the warehouse. We always keep 10 days of safety stock of beans. A new bean order must be placed when stock falls to 31 days of usage (21 days lead time plus 10 days safety stock). Milk has a lead time of 1 day and is ordered every afternoon by 3:00 PM. Cups and lids have a lead time of 5 days.
+
+4. Inventory Rules
+A full inventory count is done every week on Saturday night after closing. Branch managers must report counts to the warehouse by 9:00 AM Sunday. Our waste target is under 4% of total inventory value per month. Milk older than 2 days must be thrown away and recorded as waste.
+
+5. Returns and Complaints
+Customers may return any drink within 15 minutes of purchase for a free remake. Complaints must be answered within 24 hours. Damaged supplier deliveries must be reported within 48 hours to receive a refund.
+
+6. Opening Hours and Staffing
+All branches open from 7:00 AM to 11:00 PM, seven days a week. During Ramadan, hours change to 10:00 AM to 2:00 AM. Each shift has 3 baristas and 1 shift supervisor. There are two shifts per day: 7:00 AM to 3:00 PM and 3:00 PM to 11:00 PM.
+
+7. Sustainability
+Customers who bring their own cup receive a 10% discount. Used coffee grounds are donated to local farms in Fayoum as fertilizer. Our goal is to cut plastic use by 50% by the end of 2027.
